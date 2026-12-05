@@ -1,0 +1,11 @@
+{
+  "versionCode": 10014,
+  "versionName": "1.0.14",
+  "apk": "https://raw.githubusercontent.com/matisseduffield/pencil-releases/main/Pencil-v1.0.14.apk",
+  "size": 446942,
+  "sha256": "9fc556d720b346a10cd10cf304487d32f898a0823c5bb59a2528c4e1433ff866",
+  "publishedAt": "2026-12-05T21:44:12Z",
+  "notes": [
+    "A course's page has Scan new card, so a newer scorecard can be photographed to correct the course without typing each hole"
+  ]
+}
